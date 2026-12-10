@@ -20,3 +20,14 @@ Most-used payment method: Credit Card
 Highest-sales month: January
 Product line with the highest average rating: Diapers (3.99)
 Data-quality checks: No exact duplicate rows or duplicate transaction IDs were identified; no rows were removed for missing required fields.
+Task 3: Data Visualization
+Project Overview
+This project presents supermarket sales information in a visual dashboard. The aim is to make important patterns and comparisons easier to understand.
+Objectives
+Transform sales data into visual summaries.
+Compare important categories and measures.
+Present findings in a clear dashboard.
+Support interpretation of the dataset through charts.
+Tools Used
+Microsoft Excel
+Excel charts and dashboard features
